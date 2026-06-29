@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InternTrack — Finance internships for UK students</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-main">
+        <div class="header-branding">
+          <h1 class="site-title">InternTrack</h1>
+          <p class="site-tagline">Finance internships for UK students — updated regularly</p>
+        </div>
+        <a href="#" id="submit-btn" target="_blank" rel="noopener noreferrer" class="btn-submit">
+          + Submit a listing
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div class="filter-bar">
+      <div class="filter-group">
+        <span class="filter-label">Region</span>
+        <div class="filter-pills" data-filter="region">
+          <button class="pill active" data-value="All">All</button>
+          <button class="pill" data-value="UK">UK</button>
+          <button class="pill" data-value="US">US</button>
+          <button class="pill" data-value="HK">HK</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Sector</span>
+        <div class="filter-pills" data-filter="sector">
+          <button class="pill active" data-value="All">All</button>
+          <button class="pill" data-value="IBD">IBD</button>
+          <button class="pill" data-value="S&T">S&amp;T</button>
+          <button class="pill" data-value="Asset Management">AM</button>
+          <button class="pill" data-value="Consulting">Consulting</button>
+          <button class="pill" data-value="Other">Other</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Role Type</span>
+        <div class="filter-pills" data-filter="roleType">
+          <button class="pill active" data-value="All">All</button>
+          <button class="pill" data-value="Summer Internship">Summer</button>
+          <button class="pill" data-value="Off-cycle">Off-cycle</button>
+          <button class="pill" data-value="Graduate Role">Graduate</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Status</span>
+        <div class="filter-pills" data-filter="status">
+          <button class="pill active" data-value="All">All</button>
+          <button class="pill" data-value="Open">Open</button>
+          <button class="pill" data-value="Closed">Closed</button>
+          <button class="pill" data-value="Rolling">Rolling</button>
+        </div>
+      </div>
+
+      <div class="filter-group filter-search">
+        <span class="filter-label">Search</span>
+        <input type="text" id="search-input" placeholder="Search companies…" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+
+    <div class="table-meta">
+      <span id="result-count" class="result-count"></span>
+    </div>
+
+    <div class="table-wrapper">
+      <table id="internship-table">
+        <thead>
+          <tr>
+            <th class="th-company">Company</th>
+            <th>Sector</th>
+            <th>Region</th>
+            <th class="hide-mobile">Role Type</th>
+            <th>Status</th>
+            <th class="hide-mobile">Opens</th>
+            <th>Deadline</th>
+            <th class="hide-mobile">Notes</th>
+            <th>Apply</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+      <div id="table-message" class="table-message" style="display:none;"></div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data sourced from community contributions &nbsp;·&nbsp; Last updated: <span id="last-updated">—</span></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
